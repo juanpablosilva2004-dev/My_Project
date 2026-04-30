@@ -1,0 +1,55 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Orçamento - Horizonte Blue</title>
+    <link rel="stylesheet" href="css/style-orçamento.css">
+    <link href="https://fonts.googleapis.com/css2?family=Poppins:wght@300;400;600&display=swap" rel="stylesheet">
+</head>
+<body>
+    <nav>
+        <a href="index.html">Início</a>
+        <a href="destinos.html">Destinos</a>
+        <a href="orcamento.html">Orçamento</a>
+        <a href="login.html">Login</a>
+    </nav>
+
+
+    <header>
+        <h1>Solicitação de Orçamento</h1>
+    </header>
+
+    <section>
+        <form id="form-orcamento">
+            
+            <label>Nome:</label><br>
+            <input type="text" name="nome" required><br><br>
+
+            <label>Email:</label><br>
+            <input type="email" name="email" required><br><br>
+
+            <label>Destino:</label><br>
+            <input type="text" name="destino" required><br><br>
+
+            <label>Data de ida:</label><br>
+            <input type="date" name="ida" required><br><br>
+
+            <label>Data de volta:</label><br>
+            <input type="date" name="volta" required><br><br>
+
+            <label>Quantidade de pessoas:</label><br>
+            <input type="number" name="pessoas" min="1" required><br><br>
+
+            <label>Observações:</label><br>
+            <textarea name="obs"></textarea><br><br>
+
+            <button type="submit">Solicitar Orçamento</button>
+
+        </form>
+    </section>
+
+    <script src="js/orcamento.js"></script>
+
+</body>
+</html>
